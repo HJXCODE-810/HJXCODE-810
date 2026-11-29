@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Hrithik Jerath</h1>
-<h3 align="center">AI • Data Science • Backend Engineering</h3>
+<h3 align="center">AI • Data Science • Full-Stack Engineering</h3>
 
 ---
 
 ## 👤 About Me
 
-- Computer Engineering student  
+- Computer Engineering Graduate 
 - Interested in **AI, Data Science, NLP, and Speech Processing**  
 - Backend-focused with **REST APIs & system design**  
 - Comfortable with **C / C++ (Visual C++)** for systems-level programming  
